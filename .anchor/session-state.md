@@ -1,19 +1,21 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-22 19:15:41_  ·  branch: `claude/quirky-cannon-k69mm8`
+_Updated: 2026-12-22 19:16:24_  ·  branch: `claude/quirky-cannon-k69mm8`
 
 ## Uncommitted changes
 ```
-?? .anchor/
+ M .anchor/session-state.md
 ```
 
 Diff stat:
 ```
-
+ .anchor/session-state.md | 15 ++-------------
+ 1 file changed, 2 insertions(+), 13 deletions(-)
 ```
 
 ## Recent commits
 ```
+164e918 Add auto-saved session state
 ed457be Initial commit: teleheights website project
 ```
 
